@@ -1,0 +1,50 @@
+Sentence: I am so happy that I got the job.
+Expected Emotion: joy
+Predicted Emotion: joy
+Confidence Score: 0.9977
+--------------------------------------------------
+Sentence: Today has been an amazing day and I feel wonderful.
+Expected Emotion: joy
+Predicted Emotion: joy
+Confidence Score: 0.9987
+--------------------------------------------------
+Sentence: I feel lonely and depressed today.
+Expected Emotion: sadness
+Predicted Emotion: sadness
+Confidence Score: 0.9989
+--------------------------------------------------
+Sentence: I am heartbroken after hearing the bad news.
+Expected Emotion: sadness
+Predicted Emotion: sadness
+Confidence Score: 0.9982
+--------------------------------------------------
+Sentence: I am furious that nobody listened to me.
+Expected Emotion: anger
+Predicted Emotion: anger
+Confidence Score: 0.9976
+--------------------------------------------------
+Sentence: His rude behaviour made me extremely angry.
+Expected Emotion: anger
+Predicted Emotion: anger
+Confidence Score: 0.998
+--------------------------------------------------
+Sentence: I am scared about tomorrow's exam.
+Expected Emotion: fear
+Predicted Emotion: fear
+Confidence Score: 0.9972
+--------------------------------------------------
+Sentence: The strange noise at night frightened me.
+Expected Emotion: fear
+Predicted Emotion: fear
+Confidence Score: 0.9804
+--------------------------------------------------
+Sentence: I love spending time with my family.
+Expected Emotion: love
+Predicted Emotion: love
+Confidence Score: 0.8664
+--------------------------------------------------
+Sentence: I was shocked when I unexpectedly won the competition.
+Expected Emotion: surprise
+Predicted Emotion: surprise
+Confidence Score: 0.9763
+--------------------------------------------------
